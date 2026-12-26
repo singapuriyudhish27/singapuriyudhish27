@@ -5,7 +5,7 @@
 
 <!-- Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/singapuriyudhish27/singapuriyudhish27/main/banner.png" alt="Yudhish Singapuri — Full Stack Developer" width="250" height="250" style="border-radius:50%" />
+  <img src="https://raw.githubusercontent.com/singapuriyudhish27/singapuriyudhish27/main/banner.svg" alt="Yudhish Singapuri, Full Stack Developer with a backend focus" width="100%" />
 </div>
 
 <!-- Animated Typing Header -->
