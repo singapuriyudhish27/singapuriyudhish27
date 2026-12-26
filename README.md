@@ -51,7 +51,7 @@ I'm a backend engineer with 2 years of experience building APIs and the systems 
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,react,mongodb,mysql,git" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,react,mongodb,postgres,git" />
   <img src="https://skillicons.dev/icons?i=js,python,tailwind,postman,vscode,github,docker" />
 </p>
 
