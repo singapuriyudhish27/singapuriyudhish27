@@ -43,9 +43,8 @@ I'm a backend engineer with 2 years of experience building APIs and the systems 
 - 🗄️ Data: PostgreSQL for relational workloads, MongoDB for document-based ones
 - 🔐 Security: JWT authentication and protected routes
 - 🔌 Integrations: QuickBooks, Plaid, Gmail and real-time messaging
-- 🚢 Delivery: Containerised deployments with Docker and CapRover
-- 🤝 Open to remote backend / full-stack roles, comfortable with EU/US timezone overlap
-- 🤝 Open to **remote full-stack / backend developer roles** — comfortable with EU/US timezone overlap
+- 🚢 Delivery: Containerised deployments with Docker and CapRover/Linux
+- 🤝 Open to **remote backend / full-stack roles**, comfortable with EU/US timezone overlap
 
 <hr>
 
