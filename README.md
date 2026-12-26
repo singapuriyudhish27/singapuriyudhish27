@@ -28,9 +28,6 @@
   <a href="mailto:singapuriyudhish27@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.yudhish.in" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-534AB7?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
 </div>
 
 <hr>
