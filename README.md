@@ -37,11 +37,15 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently building **full-stack web applications** with Next.js, Node.js, and both relational (MySQL) and document (MongoDB) databases
-- 💼 ~1.5 years of professional experience across backend, full-stack, and API development — freelance + production client work
-- 💬 Ask me about **REST API design · Node.js/Express · Next.js · MongoDB · MySQL · System Design**
+I'm a backend engineer with 2 years of experience building APIs and the systems behind them, across freelance and production client work. I care about clean data models, secure auth, clear error handling and deployments that are easy to repeat.
+
+- ⚙️ Core: Node.js, Express and REST API design
+- 🗄️ Data: PostgreSQL for relational workloads, MongoDB for document-based ones
+- 🔐 Security: JWT authentication and protected routes
+- 🔌 Integrations: QuickBooks, Plaid, Gmail and real-time messaging
+- 🚢 Delivery: Containerised deployments with Docker and CapRover
+- 🤝 Open to remote backend / full-stack roles, comfortable with EU/US timezone overlap
 - 🤝 Open to **remote full-stack / backend developer roles** — comfortable with EU/US timezone overlap
-- ⚡ Also comfortable working with AI/LLM integrations (Claude API, RAG) when a project calls for it
 
 <hr>
 
